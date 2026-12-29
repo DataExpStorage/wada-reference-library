@@ -1,0 +1,8 @@
+﻿Item,Steroidal Module,Hematological Module,Endocrine Module
+Prohibited Substances/Methods detected,"Synthetic EAAS, in particular testosterone and its precursors, urine exchange.","EPO and other agents affecting erythropoiesis, blood transfusion.","hGH, hGH analogs, fragments and releasing factors, IGF-I."
+Sample type(s),Urine and Serum,Whole blood,Serum
+Primary Markers,"Urine: T/E (Testosterone to Epitestosterone ratio); 5αAdiol/E (5α-Androstane-3α,17β-diol to Epitestosterone ratio). Serum: T (Testosterone concentration); T/A4 (Testosterone to Androstenedione ratio)",HGB (Hemoglobin concentration); RET% (Reticulocyte percentage); OFFS (OFF-score),GH-2000 score; IGF-I (Insulin-like growth factor-I concentration)
+Secondary Markers,"Urine: 5αAdiol/5βAdiol (5a-Androstane-3a,17β-diol to 5β-Androstane-3a,17β-diol ratio); A/Etio (Androsterone to Etiocholanolone ratio)",ABPS (Abnormal Blood Profile Score),P-III-NP (N-terminal pro-peptide of type III collagen concentration)
+Confirmation Procedure Requests,"ATPF-CPR (urine): triggers confirmation of urinary Markers and GC/C/IRMS. SSP-CPR (urine): triggers possible confirmation of first urine sample in a Passport, including possible GC/C/IRMS. ATPF-CPR (serum): triggers confirmation of blood Markers.",None,Endocrine-CPR: triggers confirmation of elevated Markers. Isoform-Request: triggers application of hGH Isoform Differential Immunoassay when elevated IGF-I levels are confirmed.
+Mandatory Analytical Method for Laboratories,Urine - Yes; Serum - No,Yes,No
+Applicable Technical Documents,ISL TD USM; ISL TD BSM; ISL TD APMU,ISL TD HEM; ISL TD APMU,ISL TD ENDO; ISL TD APMU

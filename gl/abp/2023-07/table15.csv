@@ -1,0 +1,9 @@
+﻿Markers,"Testosterone (T), total unconjugated fraction Androstenedione (Androst-4-ene-3,17-dione, A4), total unconjugated fraction"
+Method and Instrumentation,Liquid Chromatography combined with tandem Mass Spectrometry based on triple quadrupole or HRMS analyzer (LC-MSⁿ ; n ≥ 1).
+Range of the Method,"Shall cover the ranges of Marker concentrations normally found in males and females and demonstrate linearity between 0.1 - 10 ng/mL (~ 0.35 - 35 nmol/L), at least."
+Limits of Quantification (LOQ),The LOQ shall be determined during method validation and is defined as the lowest concentration with an associated u<sub>c</sub> (%) not greater than (≤) 30% and shall be not greater than (≤) 0.1 ng/mL (~ 0.35 nmol/L).
+"Relative Standard Combined Measurement Uncertainty, u<sub>c</sub> (%)",The estimated u<sub>c</sub> (%) shall be no greater than (≤) 30% at the LOQ; and not greater than (≤) 20% when the Marker concentration is greater than (>) 0.3 ng/mL.
+Sample,Marker quantification shall be conducted on one serum Aliquot of no greater than (≤) 100 μL.
+Internal Standards,"Adequate isotopic-labelled internal standards shall be used for both Markers (e.g., Testosterone-d3 (16,16,17-d3)<sup>ii</sup> and Androstenedione-d3 (19-d3)<sup>iii</sup> )."
+Calibration,"Calibration standard(s) shall be included in each sequence of analysis. The ""Multilevel Serum Calibrator Set"" from Chromsystem<sup>iv</sup> is recommended. Other calibrators may be used as long as the method performance criteria are met."
+Quality Control,"At least two (2) quality control (QC) samples in serum containing representative low (e.g., 0.5 ng/mL) and high (e.g., 5 ng/mL) concentrations of the Markers shall be included in each analytical batch. The QCs should be prepared from authentic samples, or by spiking with a standard solution independent from that used for the calibrator(s)."

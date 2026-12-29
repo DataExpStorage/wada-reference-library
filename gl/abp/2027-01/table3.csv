@@ -1,0 +1,4 @@
+﻿Type,Abnormality,Marker type,Passport Status in ADAMS
+Atypical Passport Finding (ATPF),Outlier in last matched Sample,Primary,Atypical
+Sequence abnormality,High variance of last 5 Samples,Primary,Sequence
+Flag,Outlier in last matched Sample,Secondary,Flagged

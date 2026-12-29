@@ -1,0 +1,14 @@
+﻿-,ABPS:,Abnormal blood profile score
+-,HCT:,Hematocrit
+-,HGB:,Hemoglobin
+-,IRF:,Immature reticulocyte fraction
+-,MCH:,Mean corpuscular hemoglobin
+-,MCHC:,Mean corpuscular hemoglobin concentration
+-,MCV:,Mean corpuscular volume
+-,OFFS:,OFF-score
+-,PLT:,Platelet count
+-,RBC:,Red blood cell (erythrocyte) count
+-,RDW-SD:,Red cell distribution width (standard deviation)
+-,RET#:,Reticulocytes count
+-,RET%:,Reticulocytes percentage
+-,WBC:,White blood cells

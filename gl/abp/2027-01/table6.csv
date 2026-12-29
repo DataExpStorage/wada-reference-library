@@ -1,0 +1,12 @@
+﻿Step,Summary
+1,The ADO identifies the Athlete of interest for Testing.
+2,"The ADO identifies the ideal time for Sample collection, considering any relevant APMU recommendations."
+3,"The ADO issues the Sample collection request and specifies the type of Sample to be collected (e.g., whole blood, serum and/or urine)."
+4,The Sample Collection Authority accesses the Athlete's whereabouts information in ADAMS and any relevant Testing instructions.
+5,"Sample Collection Personnel locates the Athlete and collects the biological Sample(s) in accordance with applicable protocols; for blood Samples, the required supplementary form is completed."
+6,Sample Collection Personnel ensure proper transport to the appropriate Laboratory / ABP Laboratory having the appropriate Analytical Testing Procedure.
+7,"The Sample Collection Authority or Sample Collection Personnel enters the Doping Control Form into ADAMS without delay, linking the Sample to the Athlete's unique Passport and historical data."
+8,The Laboratory or ABP Laboratory analyzes the Sample(s) according to the applicable protocol(s) and reports the biological results in ADAMS.
+9,"Once new biological data are entered in ADAMS, the Adaptive Model updates the Athlete's Passport and generates any resulting notifications."
+10,"The APMU reviews the new or updated Passport. If an ATPF or another justified review is triggered, the APMU follows the mandatory review steps under Annex C of the ISRM, including requesting an Expert review of the Passport. The APMU records its recommendations in the APMU Report in ADAMS."
+11,"The ADO reviews and responds to any resulting APMU recommendations or Confirmation Procedure Requests, reviews and updates the Testing plan for the Athlete, and updates the Passport Custodian Report as appropriate in ADAMS."

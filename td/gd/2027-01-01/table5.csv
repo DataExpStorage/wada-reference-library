@@ -1,0 +1,10 @@
+﻿Initial Testing Procedure – DA 1,Initial Testing Procedure – DA 2,Initial Testing Procedure – Interpretation / Reporting,Confirmation Procedure – DA 1,Confirmation Procedure – DA 2,Confirmation Procedure – Interpretation / Reporting
+(-/-),(-/-),Negative Finding,(-/-),(-/-),Negative Finding
+(-/+),(-/-),Negative Finding,(-/+),(-/-),Negative Finding
+(+/+),(-/-),Negative Finding,(+/+),(-/-),Negative Finding
+(-/-),(-/+),Negative Finding,(-/-),(-/+),Negative Finding
+(-/-),(+/+),Negative Finding,(-/-),(+/+),Negative Finding
+(-/+),(-/+),PAAF,(-/+),(-/+),ATF
+(+/+),(-/+),PAAF,(+/+),(-/+),ATF
+(-/+),(+/+),PAAF,(-/+),(+/+),ATF
+(+/+),(+/+),PAAF,(+/+),(+/+),AAF

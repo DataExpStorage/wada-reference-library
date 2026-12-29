@@ -1,0 +1,190 @@
+﻿SPORT,DISCIPLINE,ERAs %,GH %⁸,GHRFs %
+Aikido,Aikido,5,5,5
+Air Sports,All,0,0,0
+American Football,American Football,5,15,15
+American Football,Flag Football,5,5,5
+Aquatics,Diving,0,5,5
+Aquatics,Swimming Sprint 100m or less,10,10,10
+Aquatics,Swimming Long Distance 800m or greater,30,5,5
+Aquatics,Swimming Middle Distance 200-400m,15,5,5
+Aquatics,Open Water,30,5,5
+Aquatics,Artistic Swimming,10,5,5
+Aquatics,Water Polo,10,10,10
+Archery,All,0,0,0
+Arm Wrestling,Arm Wrestling,5,15,15
+Athletics,Combined Events,15⁹,15,15
+Athletics,Jumps,10,15,15
+Athletics,Long Distance 3000m or greater,60,5,5
+Athletics,Middle Distance 800-1500m,30,10,10
+Athletics,Sprint 400m or less,10,15,15
+Athletics,Throws,5,15,15
+Athletics,Trail and Mountain Running,60,10,10
+Automobile Sports,All,5,0,0
+Badminton,Badminton,10,10,10
+Bandy,Bandy,5,10,10
+Baseball,Baseball,5,10,10
+Basketball,Basketball,10,10,10
+Basketball,3 on 3,10,10,10
+Basque Pelota,Basque Pelota,5,5,5
+Biathlon,Biathlon,60,10,10
+Billiards Sports,All,0,0,0
+Bobsleigh,Bobsleigh,5,10,10
+Bobsleigh,Skeleton,0,10,10
+Bodybuilding,Bodybuilding,5,30,30
+Bodybuilding,Fitness,10,30,30
+Boules Sports,All,0,0,0
+Bowling,All,0,0,0
+Boxing,Boxing,15,10,10
+Bridge,Bridge,0,0,0
+Canoe/Kayak,Sprint 200m,10,10,10
+Canoe/Kayak,Canoe Slalom,15,10,10
+Canoe/Kayak,Canoe Polo,5,10,10
+Canoe/Kayak,Middle Distance 500m,15,10,10
+Canoe/Kayak,Dragon Boat,10,5,5
+Canoe/Kayak,Freestyle,5,10,10
+Canoe/Kayak,Long Distance 1000m,30,5,5
+Canoe/Kayak,Marathon,30,5,5
+Canoe/Kayak,Ocean Racing,15⁹,5,5
+Canoe/Kayak,Wildwater,5,10,10
+Casting,Casting,0,0,0
+Cheer,Cheer,5,5,5
+Chess,Chess,0,0,0
+Cricket,All,5,10,10
+Curling,Curling,0,0,0
+Cycling,Bike Handling Skills,5,5,5
+Cycling,BMX Freestyle Park,5,10,10
+Cycling,BMX Racing,5,15,15
+Cycling,Cyclo-Cross,30,10,10
+Cycling,Mountain Bike Downhill,5,10,10
+Cycling,Mountain Bike Endurance,30,10,10
+Cycling,Mountain Bike Sprint,5,15,15
+Cycling,Road,60,10,10
+Cycling,Track Endurance,30,10,10
+Cycling,Track Sprint,5,15,15
+Dance Sport,All,5,5,5
+Darts,Darts,0,0,0
+Dragon Boat,Dragon Boat,10,5,5
+Draughts,Draughts,0,0,0
+Equestrian,Dressage,0,0,0
+Equestrian,Driving,0,0,0
+Equestrian,Eventing,5,5,5
+Equestrian,Endurance,5,5,5
+Equestrian,Jumping,5,5,5
+Equestrian,Reining,0,0,0
+Equestrian,Vaulting,5,5,5
+Fencing,Epee,5,5,5
+Fencing,Foil,5,5,5
+Fencing,Sabre,5,5,5
+Field Hockey,Field Hockey,10,10,10
+Field Hockey,Indoor,5,5,5
+Fistball,Fistball,5,5,5
+Floorball,Floorball,5,5,5
+Flying Disc,Ultimate,5,5,5
+Football,Beach Football,5,5,5
+Football,Football,10,10,10
+Football,Futsal,5,5,5
+Go,Go,0,0,0
+Golf,Golf,5,5,5
+Gymnastics,Artistic,10,10,10
+Gymnastics,Acrobatic,5,10,10
+Gymnastics,Rhythmic,5,5,5
+Gymnastics,Aerobic,10,5,5
+Gymnastics,Trampoline,5,5,5
+Gymnastics,Tumbling,5,5,5
+Handball,Beach,5,5,5
+Handball,Indoor,10,10,10
+Ice Hockey,Ice Hockey,5,10,10
+Icestocksport,Icestocksport Target,0,0,0
+Icestocksport,Icestocksport Distance,0,5,5
+Ju-Jitsu,All,10,10,10
+Judo,Judo,10,10,10
+Karate,Karate,10,10,10
+Kendo,Kendo,5,5,5
+Kickboxing,All,15,10,10
+Korfball,Korfball,10,5,5
+Lacrosse,Lacrosse,10,10,10
+LifeSaving,LifeSaving,10,5,5
+Luge,Luge,0,10,10
+Minigolf,Minigolf,0,0,0
+Modern Pentathlon,Modern Pentathlon,5,5,5
+Motorcycle Racing,All,5,0,0
+Mountaineering and Climbing,All,10,5,5
+Muaythai,Muaythai,15,10,10
+Netball,Netball,10,5,5
+Orienteering,All,15⁹,5,5
+Polo,All,5,5,5
+Powerboating,Aquabike,5,5,5
+Powerboating,Circuit,0,0,0
+Powerboating,Offshore,0,0,0
+Powerlifting,All,5,30,30
+Racquetball,Racquetball,10,5,5
+Roller Sports,Alpine and Inline Downhill,10,10,10
+Roller Sports,Artistic,5,5,5
+Roller Sports,Hockey,5,10,10
+Roller Sports,Inline Speed Skating Sprint 1000m or less,15,10,10
+Roller Sports,Inline Speed Skating Distance greater than 1000m,30,10,10
+Roller Sports,Roller Derby,5,5,5
+Roller Sports,Roller Freestyle,5,10,10
+Roller Sports,Scooter,5,10,10
+Roller Sports,Skateboarding,5,10,10
+Roller Sports,Skate-Cross,5,10,10
+Rowing,Rowing,30,10,10
+Rugby Union,Fifteens,10,10,10
+Rugby Union,Sevens,10,10,10
+Sailing,All,5,5,5
+Sambo,Sambo,10,10,10
+Savate,All,10,10,10
+Sepaktakraw,All,0,0,0
+Shooting,All,0,0,0
+Skating,Figure Skating,10,10,10
+Skating,Short Track,15,10,10
+Skating,Speed Skating 1500m or less,15,10,10
+Skating,Speed Skating greater than 1500m,30,10,10
+Skating,Synchronized Skating,10,5,5
+Skiing,Alpine,15,10,10
+Skiing,Cross-Country,60,10,10
+Skiing,Nordic Combined,30,10,10
+Skiing,Freestyle (all subdisciplines),10,5,5
+Skiing,Ski Jumping,0,5,5
+Skiing,Snowboard (all subdisciplines),10,5,5
+Ski Mountaineering,Ski Mountaineering,30,5,5
+Sleddog,Sleddog,0,0,0
+Soft Tennis,Soft Tennis,5,5,5
+Softball,Softball,5,10,10
+Sport Climbing,Boulder,10,10,10
+Sport Climbing,Combined,10,10,10
+Sport Climbing,Lead,10,10,10
+Sport Climbing,Speed,10,10,10
+Sport Fishing,Sport Fishing,0,0,0
+Squash,Squash,10,5,5
+Sumo,Sumo,10,10,10
+Surfing,All,10,5,5
+Table Tennis,Table Tennis,5,5,5
+Taekwondo,Poomsae,5,5,5
+Taekwondo,Sparring,10,10,10
+Tennis,Tennis,10,5,5
+Teqball,Teqball,5,5,5
+Triathlon,All,60,10,10
+Tug of War,Tug of War,5,10,10
+Underwater Sports,Aquathlon (Underwater Wrestling),15,10,10
+Underwater Sports,Finswimming Open Water,30,5,5
+Underwater Sports,Finswimming Pool,15,5,5
+Underwater Sports,Free Diving (all apnoea subdisciplines),15,5,5
+Underwater Sports,UW Orienteering,15,5,5
+Underwater Sports,Spearfishing,15,5,5
+Underwater Sports,Sport Diving,15,5,5
+Underwater Sports,Target Shooting,0,0,0
+Underwater Sports,UW Hockey,5,5,5
+Underwater Sports,UW Rugby,5,5,5
+Volleyball,Beach,5,5,5
+Volleyball,Volleyball,5,5,5
+Waterskiing,Barefoot,5,5,5
+Waterskiing,Cable Wakeboard,5,5,5
+Waterskiing,Cableski,5,5,5
+Waterskiing,Racing Water Ski,5,5,5
+Waterskiing,Tournament,5,5,5
+Waterskiing,Wakeboard Boat,5,5,5
+Weightlifting,Weightlifting,5,30,30
+Wrestling,All,15,10,10
+Wushu,Sanda,10,10,10
+Wushu,Taolu,5,5,5

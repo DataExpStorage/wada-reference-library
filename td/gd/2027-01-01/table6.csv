@@ -1,0 +1,9 @@
+﻿Initial Testing Procedure – CFRᵃ,Initial Testing Procedure – Interpretation / Reporting,Confirmation Procedure – CFR,Confirmation Procedure – FPAᵇ,Confirmation Procedure – Interpretation / Reporting
+(-/-),Negative Finding,,,
+(-/+) or (+/+),PAAF,(-/-),(-/-),Negative Finding
+(-/+) or (+/+),PAAF,(-/+),(-/-),Negative Finding
+(-/+) or (+/+),PAAF,(-/+),(-/+),ATF
+(-/+) or (+/+),PAAF,(-/+),(+/+),ATF
+(-/+) or (+/+),PAAF,(+/+),(-/-),Negative Finding
+(-/+) or (+/+),PAAF,(+/+),(-/+),ATF
+(-/+) or (+/+),PAAF,(+/+),(+/+),AAF

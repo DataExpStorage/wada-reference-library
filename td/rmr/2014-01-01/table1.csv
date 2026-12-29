@@ -1,0 +1,5 @@
+﻿Expert Evaluation,APMU Action
+Normal.,Continue normal Testing pattern.
+Passport suspicious: Further data is required.,Alert ADO to do Target Testing and provide recommendations.
+"Considering the information within the Athlete's Passport, it is highly unlikely that the longitudinal profile is the result of a normal physiological or pathological condition, and likely may be the result of the Use of a Prohibited Substance or Prohibited Method.","Send to two other Experts, as per section 4 of this Appendix."
+"Considering the information within the Passport, it is highly likely that the Athlete has a pathological condition.",Inform the Athlete via the ADO (or send to other Experts).

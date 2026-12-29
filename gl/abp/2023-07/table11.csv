@@ -1,0 +1,7 @@
+﻿Method and Instrumentation,Top-down (intact IGF-I) Liquid Chromatography combined with (Tandem) Mass Spectrometry based on triple quadrupole or HRMS (LC-MSⁿ ; n ≥ 1).
+Range of the Method,"Shall cover the ranges of IGF-I concentrations normally found in males and females and demonstrate linearity between 50-1000 ng/mL, at least."
+Limit of Quantification (LOQ),The LOQ shall not be greater than (≤) 50 ng/mL.
+Maximum Relative Combined Standard Measurement Uncertainty uc (%),The estimated u<sub>c</sub> (%) shall not be greater than (≤) 20%.
+Sample,"IGF-I quantification shall be conducted in duplicate (using two Aliquots of the ""A"" Sample) using a volume not greater than (≤) 50 μL of serum per replicate."
+Internal Standard,"Stable isotope-labeled IGF-I (e.g., NIST<sup>ii</sup> or ProSpec<sup>iii 15</sup> N-IGF-I)."
+Calibration,A freshly prepared single point calibrator (SPC) shall be included in each analytical batch. The Recombinant Human IGF-I calibrator from NIST (SRM 2926<sup>iv</sup> ) should be used to prepare the SPC. Any other calibration material shall be validated against the NIST SRM 2926 calibrator.

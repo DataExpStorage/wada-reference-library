@@ -1,0 +1,13 @@
+﻿Validation Requirement,Initial Testing Procedures – Qualitative Procedure,Initial Testing Procedures – Quantitative Procedureᵃ,Confirmation Procedures – Qualitative Procedure,Confirmation Procedures – Quantitative Procedureᵃ
+Selectivity,Required,Required,Required,Required
+LOD,Required,N/A,N/Aᵇ,N/A
+Reliability of Detection,Required,N/A,N/A,N/A
+Carryover,Required,Required,Required,Required
+Sample Extract Stability,Required,Required,Required,Required
+LOI,N/A,N/A,Requiredᶜ,N/Aᵈ
+Working Range,N/A,Required,N/A,Required
+LOQ,N/A,Required,N/A,Required
+Repeatability (sᵣ),N/A,Required,N/A,Required
+Intermediate Precision (s<sub>w</sub>),N/A,Required,N/A,Required
+Bias (B),N/A,Required,N/A,Required
+MU (u<sub>c</sub>),N/A,Required,N/A,Required

@@ -1,0 +1,27 @@
+﻿List class,Targets,Matrix (sample type),Mandatory by all Laboratories,Applied to all samples,Analysis in ADAMS
+Steroid esters (S1.1),"Testosterone, Nandrolone, etc",serum¹; plasma²; capillary blood³,No,No - upon TA request,OTHER (add a note)
+GC/C/IRMS,Markers urinary steroid profile (S1.1),urine,Yes,Yes (if needed as a confirmation test or if requested by TA/RMA/APMU/WADA),N/A
+GC/C/IRMS,Epiandrosterone (EpiA_),urine,No,May be used as an additional target compound (in the sulfoconjugated fraction) to determine the administration of testosterone or its precursors,GC/C/IRMS
+GC/C/IRMS,"19-NA (S1.1), Boldenone & Boldenone Metabolites (S1.1), Formestane (S4.1), 6a-hydroxy-androstenedione (S1.1)",urine,Yes (presence) No (IRMS confirmation),"Presence tested for in all samples, but if GC/C/IRMS confirmation needed, subcontract to another laboratory if no capacity",N/A
+ERAs (S2.1.1),"recEPO, dEPO, CERA, EPO-Fc",urine; serum¹; plasma²; capillary blood³,Yes,No - upon TA request,ERAs
+HIF activating agents (S2.1.2),"Daprodustat, Desidustat, IOX2, Molidustat, Roxadustat, Vadadustat",urine; capillary blood³,Yes,Yes,N/A
+HIF activating agents (S2.1.2),Cobalt Xenon,urine,No,No - upon TA request,OTHER (add a note)
+Transforming growth factor beta (TGF-ß) signalling inhibitors (S2.1.4),luspatercept sotatercept,urine; serum¹; plasma²,No,No - upon TA request,OTHER (add a note)
+Intact hCG (S2.2.1),Screening (intact or total hCG),urine,Yes,Yes,N/A
+Intact hCG (S2.2.1),"Confirmation (intact hCG, different from screening assay)",urine,No,Subcontract to another laboratory if no capacity,N/A
+LH (S2.2.1),,urine,No,No (Laboratories with capacity do test all urine samples),OTHER (add a note)
+Corticotrophins (S2.2.2),Corticorelin,urine,No,No - upon Testing Authority (TA) request,OTHER (add a note)
+hGH (S2.2.3),hGH Isoforms,serum¹,Yes,No - upon Testing Authority (TA) request,GH Isoforms
+hGH (S2.2.3),"hGH Biomarkers (IGF-I, P-III-NP)",serum¹,No,No - upon TA request,GH Biomarkers
+hGH (S2.2.3),"Endocrine Passport (IGF-I, P-III-NP)",serum¹,No,No - upon TA request,Endocrine Profile
+Small peptides,"GnRH (S2.2.1) AOD-9604, hGH 176-191 (S2.2.3) GHS (2.2.4) GHRP (2.2.4) TB-500 (S2.3) Desmopressin, Felypressin (S5)",urine; capillary blood³,Yes,No - upon TA request. GnRH also done if needed to confirm elevated LH findings. Some laboratories apply small peptides method to all samples (agreement with the TA).,GHRF (GHS/GHRP) GnRH
+Large peptides,GHRH (S2.2.3) IGF-I analogues (S2.3) Insulins (S4.4.2),urine; serum¹; plasma²; capillary blood³,No,No - upon TA request,GHRF (GHRH) IGF-1 analogues Insulins
+Anti-activin receptor IIB antibodies (S4.3) Myostatin Inhibitors (S4.3),"e.g., Bimagrumab",urine; serum¹; plasma²,No,No - upon TA request,OTHER (add a note)
+Blood Manipulation (M1.1),Homologous Blood Transfusion (HBT) - Minor Red Blood Cell Antigens,whole blood⁴,No,No - upon TA request,Blood Transfusions
+"Artificially enhancing the uptake, transport or delivery of oxygen (M1.2)",HBOCs (M1.2),serum¹; plasma²; capillary blood³; whole blood⁴,No,No - upon TA request,HBOCs
+"Artificially enhancing the uptake, transport or delivery of oxygen (M1.2)",Myo-inositol trispyrophosphate (ITPP),urine; serum¹; plasma²,No,No - upon TA request,OTHER (add a note)
+DNA analysis (M2.1),,urine; serum¹; plasma²; whole blood⁴,No,No - upon TA request if suspicious of sample switch or upon WADA request if needed as part of investigation into recEPO finding,DNA
+Proteases (M2.1),,urine; serum¹; plasma²,No,No - upon TA request if suspicious of tampering,OTHER (add a note)
+Gene Doping (M3.1),"cDNA transfer (e.g., EPO) siRNA (e.g., myostatin siRNA)",capillary blood³; whole blood⁴,No,No - upon TA request,OTHER (add a note)
+Hematological Module of ABP,Blood Markers of ABP,whole blood⁴,No,No – upon collection of ABP samples,Blood passport as ‘Sample Type’
+Blood Markers of the Steroidal Module of ABP,"Testosterone, Androstenedione (S1.1)",serum¹,No,No - upon TA request,Steroidal Blood Profile

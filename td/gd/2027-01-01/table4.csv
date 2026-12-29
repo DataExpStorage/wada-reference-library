@@ -1,0 +1,7 @@
+﻿rt-PCRᵇ,FSAᵈ,Interpretation / Reporting
+-/-,NA/NAᵉ,Negative Finding
+-/+,NAᵉ/-,Negative Finding
+-/+,NAᵉ/+,ATF
++/+,-/-,Negative Finding
++/+,-/+,ATF
++/+,+/+,AAF
